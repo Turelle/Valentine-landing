@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valentine — Minimal</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Animated background hearts -->
+  <div class="bg-anim" aria-hidden="true">
+    <span class="bg-heart" style="--x:6%;  --s:10px; --d:12s; --dl:-2s;"></span>
+    <span class="bg-heart" style="--x:14%; --s:14px; --d:14s; --dl:-6s;"></span>
+    <span class="bg-heart" style="--x:22%; --s:9px;  --d:11s; --dl:-8s;"></span>
+    <span class="bg-heart" style="--x:31%; --s:16px; --d:16s; --dl:-4s;"></span>
+    <span class="bg-heart" style="--x:38%; --s:12px; --d:13s; --dl:-9s;"></span>
+    <span class="bg-heart" style="--x:46%; --s:18px; --d:18s; --dl:-7s;"></span>
+    <span class="bg-heart" style="--x:53%; --s:10px; --d:12s; --dl:-10s;"></span>
+    <span class="bg-heart" style="--x:61%; --s:14px; --d:15s; --dl:-5s;"></span>
+    <span class="bg-heart" style="--x:68%; --s:11px; --d:13s; --dl:-11s;"></span>
+    <span class="bg-heart" style="--x:76%; --s:16px; --d:17s; --dl:-3s;"></span>
+    <span class="bg-heart" style="--x:84%; --s:9px;  --d:11s; --dl:-12s;"></span>
+    <span class="bg-heart" style="--x:92%; --s:13px; --d:14s; --dl:-8s;"></span>
+  </div>
+
+  <main class="wrap">
+    <header class="top">
+      <div class="badge">
+        <span class="dot"></span>
+        Valentine postcard for my kitty 
+      </div>
+
+      <h1>Для тебе 💌</h1>
+
+      <div class="actions">
+        <button class="btn primary" id="toggleBtn" type="button" aria-expanded="false">
+          <span class="btnText">Відкрити листівку</span>
+          <span class="icon" aria-hidden="true">💗</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="grid" id="card">
+      <article class="card">
+        <div class="flipWrap" id="flipWrap">
+
+          <div class="flip">
+            <div class="flipInner" id="flipInner">
+
+              <!-- FRONT -->
+              <div class="face front" aria-label="Передня сторона листівки">
+                <div class="frontMark">To: My Sunshine</div>
+                <div class="frontMark from">From: Your beloved boy</div>
+
+                <div class="frontHeart" id="frontHeart" aria-hidden="true"></div>
+
+                <div class="frontText">
+                  <div class="frontLine">Тицни на кнопку</div>
+                  <div class="frontSub">щоб відкрити </div>
+                </div>
+              </div>
+
+              <!-- BACK -->
+              <div class="face back" aria-label="Внутрішня сторона листівки">
+                <div class="msg" aria-live="polite">
+                  <div class="msgTitle" id="msgTitle">Для тебе 💌</div>
+                  <div class="msgText" id="msgText">
+                    Ти робиш мої дні теплішими.<br/>
+                    Дякую, що ти є. ❤️
+                  </div>
+                </div>
+
+                <div class="backFooter">
+                  <button class="btn mini" id="closeBtn" type="button">Закрити</button>
+                </div>
+              </div>
+
+            </div> <!-- /flipInner -->
+          </div> <!-- /flip -->
+
+          <!-- Burst hearts on open -->
+          <div class="burst" aria-hidden="true">
+            <span class="b" style="--x:20%; --dx:-18px; --d:0.00s; --s:12px;"></span>
+            <span class="b" style="--x:32%; --dx: 10px; --d:0.06s; --s:10px;"></span>
+            <span class="b" style="--x:44%; --dx:-14px; --d:0.12s; --s:14px;"></span>
+            <span class="b" style="--x:56%; --dx: 16px; --d:0.18s; --s:11px;"></span>
+            <span class="b" style="--x:68%; --dx:-10px; --d:0.10s; --s:13px;"></span>
+            <span class="b" style="--x:80%; --dx: 18px; --d:0.22s; --s:10px;"></span>
+          </div>
+
+        </div> <!-- /flipWrap -->
+      </article>
+    </section>
+  </main>
+</body>
+</html>
